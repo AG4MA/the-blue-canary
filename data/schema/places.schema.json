@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://the-blue-canary/schema/places.schema.json",
+  "title": "Blue Canary Place",
+  "description": "Schema for the `properties` object of each GeoJSON Feature in data/places/*.geojson",
+  "type": "object",
+  "required": ["id", "name", "category", "verified"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Stable kebab-case slug, used for deep links (?place=<id>)"
+    },
+    "name": { "type": "string" },
+    "category": {
+      "type": "string",
+      "enum": [
+        "coliving",
+        "hostel",
+        "outdoor_gym",
+        "surf_school",
+        "surf_spot",
+        "bar",
+        "pub",
+        "club",
+        "coworking",
+        "beach",
+        "food",
+        "viewpoint",
+        "other"
+      ]
+    },
+    "description": { "type": "string", "description": "Short English description shown in the map popup" },
+    "address": { "type": "string" },
+    "neighborhood": { "type": "string", "description": "e.g. Las Canteras, Vegueta, Triana, La Isleta" },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "website": { "type": "string", "format": "uri" },
+        "instagram": { "type": "string", "format": "uri" },
+        "google_maps": { "type": "string", "format": "uri" },
+        "whatsapp": { "type": "string", "format": "uri" }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Free-form tags, e.g. ['calisthenics', 'free', 'sunset', 'beginner-friendly']"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["osm", "google_places", "manual", "community"],
+      "description": "Where this entry came from"
+    },
+    "verified": {
+      "type": "boolean",
+      "description": "true only after someone confirmed it on the ground"
+    },
+    "notes": { "type": "string", "description": "Internal notes, not shown on the map" }
+  }
+}

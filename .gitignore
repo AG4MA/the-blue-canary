@@ -1,0 +1,28 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+*.log
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.egg-info/
+
+# Scraper raw dumps
+scraper/raw/
+
+# WhatsApp session state (never commit)
+services/whatsapp-bot/session/
+*.session
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

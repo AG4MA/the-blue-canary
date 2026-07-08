@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "name": "seed",
+  "description": "First hand-written seed entries. Everything here is verified: false until checked on the ground. Real datasets will be split per category (colivings.geojson, bars.geojson, ...).",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-15.4383, 28.1396] },
+      "properties": {
+        "id": "las-canteras-beach",
+        "name": "Playa de Las Canteras",
+        "category": "beach",
+        "description": "The city beach — 3 km of sand, the social spine of Las Palmas. Most of the community lives within walking distance.",
+        "neighborhood": "Las Canteras",
+        "tags": ["swimming", "sunset", "promenade"],
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-15.4478, 28.1330] },
+      "properties": {
+        "id": "la-cicer-surf",
+        "name": "La Cícer (surf zone)",
+        "category": "surf_spot",
+        "description": "The surf end of Las Canteras. Beginner-friendly beach break, surrounded by surf schools.",
+        "neighborhood": "Guanarteme",
+        "tags": ["surf", "beginner-friendly", "surf-schools"],
+        "source": "manual",
+        "verified": false
+      }
+    }
+  ]
+}
