@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "name": "hostel",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433897,
+          28.142114
+        ]
+      },
+      "properties": {
+        "id": "aguita-house",
+        "name": "Agüita House",
+        "category": "hostel",
+        "neighborhood": "Las Canteras",
+        "address": "Paseo de Las Canteras 53",
+        "description": "Social surf hostel on the Las Canteras promenade; events and communal areas, great for solo travelers.",
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.443775,
+          28.131393
+        ]
+      },
+      "properties": {
+        "id": "la-ventana-azul-surf-hostel",
+        "name": "La Ventana Azul Surf Hostel",
+        "category": "hostel",
+        "neighborhood": "Las Canteras",
+        "address": "Calle El Salvador 7",
+        "description": "Surf hostel right on Las Canteras; board storage, coworking corner, international backpacker hub.",
+        "links": {
+          "website": "https://ventana-azul.net"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435422,
+          28.140559
+        ]
+      },
+      "properties": {
+        "id": "tamaran-house",
+        "name": "Tamaran House",
+        "category": "hostel",
+        "description": "Cosy hostel with sea-view rooftop, ~10 min from Las Canteras.",
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.442036,
+          28.131676
+        ]
+      },
+      "properties": {
+        "id": "the-wave-temple",
+        "name": "The Wave Temple",
+        "category": "hostel",
+        "neighborhood": "Guanarteme",
+        "address": "Calle Panamá 81",
+        "description": "Small friendly surf-style hostel steps from Las Canteras; shared kitchen, surf lessons, sunset terrace.",
+        "source": "manual",
+        "verified": false
+      }
+    }
+  ]
+}

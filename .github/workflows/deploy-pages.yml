@@ -1,0 +1,43 @@
+name: Deploy map to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data/places
+          cp -r apps/web/. _site/
+          cp data/places/*.geojson _site/data/places/
+          # regenerate the manifest from the files actually present
+          (cd _site/data/places && ls *.geojson | python3 -c "import sys, json; print(json.dumps([l.strip() for l in sys.stdin]))") > _site/data/places/index.json
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

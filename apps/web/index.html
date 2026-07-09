@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Blue Canary — Las Palmas community map</title>
+  <meta name="description" content="The community map of Las Palmas de Gran Canaria: colivings, hostels, outdoor gyms, surf, nightlife. Join the community." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐦</text></svg>" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-emoji">🐦</span>
+      <div>
+        <h1>The Blue Canary</h1>
+        <p>The community map of Las Palmas de Gran Canaria</p>
+      </div>
+    </div>
+    <button id="join-btn" class="join-btn">Join the community 💬</button>
+  </header>
+
+  <nav id="filters" class="filters" aria-label="Category filters"></nav>
+
+  <div id="map" role="application" aria-label="Map of Las Palmas"></div>
+
+  <dialog id="join-modal" class="join-modal">
+    <h2>Join The Blue Canary 🐦</h2>
+    <p>One WhatsApp community for the people of Las Palmas' colivings &amp; hostels — sport, shared meals, surf, nightlife, events. All in English.</p>
+    <div class="join-links">
+      <a id="whatsapp-link" class="join-link whatsapp" href="#" target="_blank" rel="noopener">💬 Join on WhatsApp</a>
+      <a id="instagram-link" class="join-link instagram" href="#" target="_blank" rel="noopener">📸 Follow on Instagram</a>
+      <a id="github-link" class="join-link github" href="#" target="_blank" rel="noopener">🛠️ Contribute on GitHub</a>
+    </div>
+    <p id="join-note" class="join-note"></p>
+    <button id="join-close" class="join-close">Close</button>
+  </dialog>
+
+  <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

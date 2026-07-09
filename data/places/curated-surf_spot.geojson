@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "name": "surf_spot",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4478,
+          28.133
+        ]
+      },
+      "properties": {
+        "id": "la-cicer-surf",
+        "name": "La Cícer (surf zone)",
+        "category": "surf_spot",
+        "neighborhood": "Guanarteme",
+        "description": "The surf end of Las Canteras. Beginner-friendly beach break, surrounded by surf schools.",
+        "source": "manual",
+        "verified": false
+      }
+    }
+  ]
+}

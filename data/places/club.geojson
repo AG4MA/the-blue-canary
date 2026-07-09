@@ -1,0 +1,316 @@
+{
+  "type": "FeatureCollection",
+  "name": "club",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429603,
+          28.136228
+        ]
+      },
+      "properties": {
+        "id": "bravia-n12736554401",
+        "name": "Bravia",
+        "category": "club",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle León y Castillo 389"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439453,
+          28.135127
+        ]
+      },
+      "properties": {
+        "id": "buganvilla-rock-n5254458166",
+        "name": "Buganvilla Rock",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435935,
+          28.134153
+        ]
+      },
+      "properties": {
+        "id": "coco-bongo-n5233366558",
+        "name": "Coco Bongo",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431896,
+          28.139865
+        ]
+      },
+      "properties": {
+        "id": "cuba-mia-disco-n5191880183",
+        "name": "Cuba Mía Disco",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43622,
+          28.134185
+        ]
+      },
+      "properties": {
+        "id": "discoteca-canandonga-n5233366567",
+        "name": "Discoteca Cañandonga",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429638,
+          28.136268
+        ]
+      },
+      "properties": {
+        "id": "el-altar-n7099233485",
+        "name": "El Altar",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43777,
+          28.13685
+        ]
+      },
+      "properties": {
+        "id": "hola-canteras-club-n13296596205",
+        "name": "¡Hola! Canteras Club",
+        "category": "club",
+        "source": "osm",
+        "verified": false,
+        "address": "Paseo Las Canteras 68"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432042,
+          28.139785
+        ]
+      },
+      "properties": {
+        "id": "kaotico-alternative-disco-bar-n12170814301",
+        "name": "Kaótico Alternative Disco Bar",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.443965,
+          28.124677
+        ]
+      },
+      "properties": {
+        "id": "las-palmeras-golf-n442399528",
+        "name": "Las Palmeras Golf",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432742,
+          28.138931
+        ]
+      },
+      "properties": {
+        "id": "latin-palace-n5191880204",
+        "name": "Latin Palace",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435797,
+          28.139873
+        ]
+      },
+      "properties": {
+        "id": "moma-club-n13296596202",
+        "name": "Moma Club",
+        "category": "club",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Doctor Gráu Bassas 41"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.419426,
+          28.1085
+        ]
+      },
+      "properties": {
+        "id": "paraninfo-generacion-x-n4349824566",
+        "name": "Paraninfo Generación X",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.450586,
+          28.129691
+        ]
+      },
+      "properties": {
+        "id": "sala-nasdaq-n435545280",
+        "name": "Sala Nasdaq",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435494,
+          28.136821
+        ]
+      },
+      "properties": {
+        "id": "salsoteca-la-pequena-habana-n436700948",
+        "name": "Salsoteca La Pequeña Habana",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.426617,
+          28.141297
+        ]
+      },
+      "properties": {
+        "id": "savana-n10163855017",
+        "name": "Savana",
+        "category": "club",
+        "source": "osm",
+        "verified": false,
+        "address": "Muelle Santa Catalina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.424876,
+          28.123223
+        ]
+      },
+      "properties": {
+        "id": "terraza-budweiser-n442399535",
+        "name": "Terraza Budweiser",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.424834,
+          28.123347
+        ]
+      },
+      "properties": {
+        "id": "terraza-johnnie-walker-n436440053",
+        "name": "Terraza Johnnie Walker",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415788,
+          28.102616
+        ]
+      },
+      "properties": {
+        "id": "the-paper-club-n4254556105",
+        "name": "The Paper Club",
+        "category": "club",
+        "source": "osm",
+        "verified": false
+      }
+    }
+  ]
+}

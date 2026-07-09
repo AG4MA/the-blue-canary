@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "name": "surf_school",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.444787,
+          28.130659
+        ]
+      },
+      "properties": {
+        "id": "aguita-surf-school",
+        "name": "Agüita Surf School",
+        "category": "surf_school",
+        "neighborhood": "Guanarteme",
+        "address": "Calle Numancia 47",
+        "description": "Surf school and rental run by the Agüita House crew, near La Cícer.",
+        "source": "manual",
+        "verified": false
+      }
+    }
+  ]
+}

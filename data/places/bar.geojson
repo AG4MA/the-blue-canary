@@ -1,0 +1,2679 @@
+{
+  "type": "FeatureCollection",
+  "name": "bar",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435142,
+          28.138589
+        ]
+      },
+      "properties": {
+        "id": "79-bar-n5194557122",
+        "name": "79 Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435147,
+          28.13863
+        ]
+      },
+      "properties": {
+        "id": "abuela-bar-n7152051258",
+        "name": "Abuela Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Mariana Pineda 9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434432,
+          28.136139
+        ]
+      },
+      "properties": {
+        "id": "aloha-tiki-bar-n5198453476",
+        "name": "Aloha Tiki Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433493,
+          28.136893
+        ]
+      },
+      "properties": {
+        "id": "bar-ca-melo-n13342956211",
+        "name": "Bar Ca'Melo",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.419784,
+          28.151784
+        ]
+      },
+      "properties": {
+        "id": "bar-cacique-n8207134125",
+        "name": "Bar Cacique",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430704,
+          28.14529
+        ]
+      },
+      "properties": {
+        "id": "bar-cafetaria-los-anos-locos-n3425077187",
+        "name": "Bar cafetaria Los Años Locos",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415536,
+          28.102867
+        ]
+      },
+      "properties": {
+        "id": "bar-cafeteria-ca-jonas-ii-n4266921091",
+        "name": "Bar Cafetería Ca' Jonás II",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434133,
+          28.13525
+        ]
+      },
+      "properties": {
+        "id": "bar-cafeteria-el-pasaje-n11847278669",
+        "name": "Bar cafeteria El pasaje",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Juan Manuel Durán González 41"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.437626,
+          28.106943
+        ]
+      },
+      "properties": {
+        "id": "bar-cafeteria-la-antigua-n13619137801",
+        "name": "Bar Cafetería La Antigua",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle de Don Pedro Infinito 190",
+        "tags": [
+          "regional"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415951,
+          28.103574
+        ]
+      },
+      "properties": {
+        "id": "bar-cafeteria-las-rosas-n4266921092",
+        "name": "Bar Cafetería Las Rosas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.42044,
+          28.106645
+        ]
+      },
+      "properties": {
+        "id": "bar-correos-n4335483730",
+        "name": "Bar Correos",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432125,
+          28.140512
+        ]
+      },
+      "properties": {
+        "id": "bar-da-vinci-n5191402209",
+        "name": "Bar Da Vinci",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434668,
+          28.1392
+        ]
+      },
+      "properties": {
+        "id": "bar-dominican-republic-n5194429609",
+        "name": "Bar Dominican Republic",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430022,
+          28.136397
+        ]
+      },
+      "properties": {
+        "id": "bar-el-altar-n5198453481",
+        "name": "Bar El Altar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434136,
+          28.135392
+        ]
+      },
+      "properties": {
+        "id": "bar-el-campesino-2-n5198453482",
+        "name": "Bar El Campesino 2",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430069,
+          28.130463
+        ]
+      },
+      "properties": {
+        "id": "bar-el-cubi-n5206553474",
+        "name": "Bar El Cubi",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.423252,
+          28.118018
+        ]
+      },
+      "properties": {
+        "id": "bar-erica-n5222288077",
+        "name": "Bar Erica",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.421731,
+          28.151196
+        ]
+      },
+      "properties": {
+        "id": "bar-furia-n8207134176",
+        "name": "Bar Furia",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4295,
+          28.135524
+        ]
+      },
+      "properties": {
+        "id": "bar-la-crema-n5202747204",
+        "name": "Bar La Crema",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431026,
+          28.141465
+        ]
+      },
+      "properties": {
+        "id": "bar-la-fabbrica-n5191402210",
+        "name": "Bar La Fabbrica",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432264,
+          28.131036
+        ]
+      },
+      "properties": {
+        "id": "bar-la-sacristia-n5206496774",
+        "name": "Bar La Sacristía",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.475473,
+          28.1161
+        ]
+      },
+      "properties": {
+        "id": "bar-los-giles-n6431548946",
+        "name": "Bar Los Giles",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439248,
+          28.135051
+        ]
+      },
+      "properties": {
+        "id": "bar-los-marineros-n5254458156",
+        "name": "Bar Los Marineros",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.421841,
+          28.15122
+        ]
+      },
+      "properties": {
+        "id": "bar-misaki-n8207134178",
+        "name": "Bar Misaki",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.412022,
+          28.16017
+        ]
+      },
+      "properties": {
+        "id": "bar-puerto-luz-n6100491513",
+        "name": "Bar Puerto Luz",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.444982,
+          28.128925
+        ]
+      },
+      "properties": {
+        "id": "bar-ruta-23-n5459893610",
+        "name": "Bar Ruta 23",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43189,
+          28.139701
+        ]
+      },
+      "properties": {
+        "id": "bar-san-remo-n5191880171",
+        "name": "Bar San Remo",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Secretario Artiles 42",
+        "links": {
+          "website": "https://www.sanremobar.es"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4339,
+          28.130735
+        ]
+      },
+      "properties": {
+        "id": "bar-tatono-n5206553476",
+        "name": "Bar Tatono",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431085,
+          28.110425
+        ]
+      },
+      "properties": {
+        "id": "bar-texas-n11746067830",
+        "name": "Bar Texas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle de Don Pedro Infinito 24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.422208,
+          28.11309
+        ]
+      },
+      "properties": {
+        "id": "bar-valparaiso-n4351709136",
+        "name": "Bar Valparaíso",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439638,
+          28.132807
+        ]
+      },
+      "properties": {
+        "id": "bar-velarde-n5405888308",
+        "name": "Bar Velarde",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.421424,
+          28.113644
+        ]
+      },
+      "properties": {
+        "id": "bar-veneguera-n4372003870",
+        "name": "Bar Veneguera",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43918,
+          28.134632
+        ]
+      },
+      "properties": {
+        "id": "begin-n5254458160",
+        "name": "Begin",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434088,
+          28.136969
+        ]
+      },
+      "properties": {
+        "id": "bembe-n4607538194",
+        "name": "Bembé",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Joaquín Costa 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433966,
+          28.138315
+        ]
+      },
+      "properties": {
+        "id": "bierhaus-cerveceria-alemana-n5194555152",
+        "name": "Bierhaus Cervecería Alemana",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435185,
+          28.13672
+        ]
+      },
+      "properties": {
+        "id": "bimba-n13340204664",
+        "name": "Bimba",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435152,
+          28.139981
+        ]
+      },
+      "properties": {
+        "id": "black-door-bar-n5191402215",
+        "name": "Black Door Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433466,
+          28.140442
+        ]
+      },
+      "properties": {
+        "id": "black-white-shisha-club-n5191402214",
+        "name": "Black & White Shisha Club",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435523,
+          28.137738
+        ]
+      },
+      "properties": {
+        "id": "bochinche-el-chato-n5233366545",
+        "name": "Bochinche El Chato",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.419174,
+          28.108648
+        ]
+      },
+      "properties": {
+        "id": "bodega-del-cura-n4349824535",
+        "name": "Bodega del Cura",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43581,
+          28.138074
+        ]
+      },
+      "properties": {
+        "id": "bodegon-pachichi-n5194555155",
+        "name": "Bodegón Pachichi",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.421535,
+          28.150571
+        ]
+      },
+      "properties": {
+        "id": "bristol-n7746830279",
+        "name": "Bristol",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430408,
+          28.135241
+        ]
+      },
+      "properties": {
+        "id": "ca-tibi-n5202747207",
+        "name": "Ca' Tibi",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429467,
+          28.134655
+        ]
+      },
+      "properties": {
+        "id": "cabali-n3437668797",
+        "name": "Cabali",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.422472,
+          28.114687
+        ]
+      },
+      "properties": {
+        "id": "cafe-del-mar-n582181845",
+        "name": "Café del Mar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.428328,
+          28.148796
+        ]
+      },
+      "properties": {
+        "id": "cafetaria-churreria-la-union-n5916626146",
+        "name": "Cafetaria Churreria La Union",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "churro"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434223,
+          28.140618
+        ]
+      },
+      "properties": {
+        "id": "camaleon-n5191402220",
+        "name": "Camaleón",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420053,
+          28.111264
+        ]
+      },
+      "properties": {
+        "id": "canarias-brew-n11701185169",
+        "name": "Canarias Brew",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Plaza Padre Hilario 6",
+        "tags": [
+          "sandwich"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.436387,
+          28.134467
+        ]
+      },
+      "properties": {
+        "id": "carlichi-n5233366549",
+        "name": "Carlichi",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435136,
+          28.138154
+        ]
+      },
+      "properties": {
+        "id": "cerveceria-coriasso-s-n5194555161",
+        "name": "Cervecería Coriasso's",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434321,
+          28.136874
+        ]
+      },
+      "properties": {
+        "id": "cerveceria-los-milagros-n5198675194",
+        "name": "Cervecería Los Milagros",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434098,
+          28.13688
+        ]
+      },
+      "properties": {
+        "id": "cerveceria-mac-gregor-n5198453500",
+        "name": "Cervecería Mac Gregor",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432907,
+          28.138918
+        ]
+      },
+      "properties": {
+        "id": "cerveceria-the-situation-n5191880177",
+        "name": "Cervecería The Situation",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429919,
+          28.138497
+        ]
+      },
+      "properties": {
+        "id": "chester-lounge-bar-n5194555162",
+        "name": "Chester Lounge & Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429428,
+          28.135529
+        ]
+      },
+      "properties": {
+        "id": "chistera-manolo-vieira-n5202747212",
+        "name": "Chistera Manolo Vieira",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432722,
+          28.141884
+        ]
+      },
+      "properties": {
+        "id": "cicorella-n13277557782",
+        "name": "Cicorella",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434616,
+          28.137781
+        ]
+      },
+      "properties": {
+        "id": "citrus-n5194555163",
+        "name": "Citrus",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432169,
+          28.127725
+        ]
+      },
+      "properties": {
+        "id": "cubo-producciones-n5214997488",
+        "name": "Cubo Producciones",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435775,
+          28.13959
+        ]
+      },
+      "properties": {
+        "id": "deja-vu-las-palmas-n5194432623",
+        "name": "Deja Vu las Palmas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430103,
+          28.147723
+        ]
+      },
+      "properties": {
+        "id": "don-jamon-n9844633042",
+        "name": "Don Jamón",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435025,
+          28.139405
+        ]
+      },
+      "properties": {
+        "id": "el-beso-pub-n5191880186",
+        "name": "El Beso pub",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435499,
+          28.138036
+        ]
+      },
+      "properties": {
+        "id": "el-bodegon-roberto-yeni-n5194555170",
+        "name": "El Bodegón Roberto Yeni",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429324,
+          28.147517
+        ]
+      },
+      "properties": {
+        "id": "el-corazon-de-cuba-n9137710409",
+        "name": "El Corazon De Cuba",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43215,
+          28.142257
+        ]
+      },
+      "properties": {
+        "id": "el-escondite-n5191880201",
+        "name": "El Escondite",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433658,
+          28.12956
+        ]
+      },
+      "properties": {
+        "id": "el-fenix-n5206604670",
+        "name": "El Fénix",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435178,
+          28.140467
+        ]
+      },
+      "properties": {
+        "id": "el-garaje-n5191404033",
+        "name": "El Garaje",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.42012,
+          28.109991
+        ]
+      },
+      "properties": {
+        "id": "el-guincho-n4353876591",
+        "name": "El Guincho",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435173,
+          28.13759
+        ]
+      },
+      "properties": {
+        "id": "el-gustito-latino-n5233366575",
+        "name": "El Gustito Latino",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433961,
+          28.136826
+        ]
+      },
+      "properties": {
+        "id": "el-lison-n13340221197",
+        "name": "el Lison",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.413448,
+          28.102029
+        ]
+      },
+      "properties": {
+        "id": "el-mendizabal-n3951662063",
+        "name": "El Mendizábal",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.423026,
+          28.11549
+        ]
+      },
+      "properties": {
+        "id": "el-obrero-n567907643",
+        "name": "El Obrero",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.475196,
+          28.112834
+        ]
+      },
+      "properties": {
+        "id": "el-rincon-de-panchito-n6431548948",
+        "name": "El Rincón de Panchito",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43414,
+          28.13782
+        ]
+      },
+      "properties": {
+        "id": "el-viajero-las-palmas-n5194555172",
+        "name": "El Viajero Las Palmas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431243,
+          28.148987
+        ]
+      },
+      "properties": {
+        "id": "f29-bar-n10163919517",
+        "name": "F29 Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Prudencio Morales 29",
+        "links": {
+          "website": "https://f29bar.es/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420524,
+          28.110886
+        ]
+      },
+      "properties": {
+        "id": "feten-n4353876593",
+        "name": "Feten",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431205,
+          28.136224
+        ]
+      },
+      "properties": {
+        "id": "frida-n5198453523",
+        "name": "Frida",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420073,
+          28.106708
+        ]
+      },
+      "properties": {
+        "id": "friki-bar-n11654579332",
+        "name": "Friki bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435277,
+          28.140563
+        ]
+      },
+      "properties": {
+        "id": "garage-32-n5191404044",
+        "name": "Garage 32",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.421595,
+          28.150558
+        ]
+      },
+      "properties": {
+        "id": "haway-n7746830280",
+        "name": "Haway",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434048,
+          28.132849
+        ]
+      },
+      "properties": {
+        "id": "hoock-las-palmas-n5204855166",
+        "name": "Hoock Las Palmas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.426026,
+          28.115374
+        ]
+      },
+      "properties": {
+        "id": "il-cafe-n4377205738",
+        "name": "Il Cafe",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434134,
+          28.137551
+        ]
+      },
+      "properties": {
+        "id": "industrial-19-n13359281107",
+        "name": "industrial 19",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431479,
+          28.139962
+        ]
+      },
+      "properties": {
+        "id": "instinto-n13129012219",
+        "name": "Instinto",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434796,
+          28.141009
+        ]
+      },
+      "properties": {
+        "id": "karaoke-bar-bossanova-n5191404055",
+        "name": "Karaoke Bar Bossanova",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.41608,
+          28.102148
+        ]
+      },
+      "properties": {
+        "id": "kojak-n7167153180",
+        "name": "Kojak",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.418805,
+          28.110942
+        ]
+      },
+      "properties": {
+        "id": "kraken-alternative-music-pub-n11164790605",
+        "name": "Kraken Alternative Music Pub",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434784,
+          28.140086
+        ]
+      },
+      "properties": {
+        "id": "la-aurora-piano-bar-karaoke-n5191404056",
+        "name": "La Aurora Piano Bar Karaoke",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415239,
+          28.102595
+        ]
+      },
+      "properties": {
+        "id": "la-azotea-de-benito-n4254556103",
+        "name": "La Azotea de Benito",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43048,
+          28.144339
+        ]
+      },
+      "properties": {
+        "id": "la-biznaga-malaga-n436044120",
+        "name": "La biznaga Málaga",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432076,
+          28.140504
+        ]
+      },
+      "properties": {
+        "id": "la-buena-vida-n12772607701",
+        "name": "La buena vida",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.413216,
+          28.101881
+        ]
+      },
+      "properties": {
+        "id": "la-buena-vida-n5046673939",
+        "name": "La Buena Vida",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434268,
+          28.136673
+        ]
+      },
+      "properties": {
+        "id": "la-clara-n13340230693",
+        "name": "LA Clara",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.479567,
+          28.097981
+        ]
+      },
+      "properties": {
+        "id": "la-estacion-n6431548984",
+        "name": "La Estación",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.436376,
+          28.138096
+        ]
+      },
+      "properties": {
+        "id": "la-guarida-del-blues-n5971921252",
+        "name": "La Guarida del Blues",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431915,
+          28.14043
+        ]
+      },
+      "properties": {
+        "id": "la-madrilena-n5191404062",
+        "name": "La Madrileña",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433414,
+          28.142476
+        ]
+      },
+      "properties": {
+        "id": "la-marina-bar-n12416704043",
+        "name": "La Marina Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429171,
+          28.147318
+        ]
+      },
+      "properties": {
+        "id": "la-pasarela-del-mercado-n9844633054",
+        "name": "La Pasarela del Mercado",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415682,
+          28.103126
+        ]
+      },
+      "properties": {
+        "id": "la-pata-de-triana-n8294253336",
+        "name": "La Pata de Triana",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.41694,
+          28.105808
+        ]
+      },
+      "properties": {
+        "id": "la-pepa-de-triana-n4336595989",
+        "name": "La Pepa de Triana",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "links": {
+          "website": "https://www.gran-canaria-reise.info/p/restaurante-la-pepa-de-triana.html"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.424676,
+          28.120225
+        ]
+      },
+      "properties": {
+        "id": "la-taberna-de-los-vinos-n5215000321",
+        "name": "La Taberna de los Vinos",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Avenida Juan XXIII"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.416193,
+          28.101792
+        ]
+      },
+      "properties": {
+        "id": "la-taberna-el-rocio-n4342971952",
+        "name": "La Taberna El Rocío",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420913,
+          28.106968
+        ]
+      },
+      "properties": {
+        "id": "la-tahona-n5584334439",
+        "name": "La Tahona",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.436782,
+          28.132808
+        ]
+      },
+      "properties": {
+        "id": "la-tasca-de-los-vinos-n5428869143",
+        "name": "La Tasca de los Vinos",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432623,
+          28.135627
+        ]
+      },
+      "properties": {
+        "id": "la-tasca-de-lua-n6760725720",
+        "name": "La Tasca de Lua",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431358,
+          28.138346
+        ]
+      },
+      "properties": {
+        "id": "la-tasquita-d-ivan-n5194555181",
+        "name": "La Tasquita d'Ivan",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.424083,
+          28.150718
+        ]
+      },
+      "properties": {
+        "id": "la-tasquita-de-jaina-n8207134163",
+        "name": "La Tasquita de Jaina",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434038,
+          28.138044
+        ]
+      },
+      "properties": {
+        "id": "la-terminal-n5297379210",
+        "name": "La Terminal",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434605,
+          28.138336
+        ]
+      },
+      "properties": {
+        "id": "la-torre-de-los-taxistas-n5194555182",
+        "name": "La Torre de los Taxistas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.414665,
+          28.101467
+        ]
+      },
+      "properties": {
+        "id": "la-vegueta-de-colon-n5082037538",
+        "name": "La Vegueta de Colón",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433586,
+          28.130923
+        ]
+      },
+      "properties": {
+        "id": "las-cazuelas-de-antonio-n5206553494",
+        "name": "Las Cazuelas de Antonio",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435478,
+          28.137379
+        ]
+      },
+      "properties": {
+        "id": "little-beach-n5233366601",
+        "name": "Little Beach",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434732,
+          28.137492
+        ]
+      },
+      "properties": {
+        "id": "little-buddha-shisha-club-n5194555183",
+        "name": "Little Buddha Shisha Club",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434289,
+          28.135464
+        ]
+      },
+      "properties": {
+        "id": "lonatural-biologic-bar-n5198453548",
+        "name": "LoNatural Biologic Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.422858,
+          28.115606
+        ]
+      },
+      "properties": {
+        "id": "los-tropicos-n4379032257",
+        "name": "Los Trópicos",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434608,
+          28.138079
+        ]
+      },
+      "properties": {
+        "id": "malasana-las-palmas-n5194555186",
+        "name": "Malasaña Las Palmas",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434662,
+          28.140715
+        ]
+      },
+      "properties": {
+        "id": "manhattan-karaoke-bar-n5194432641",
+        "name": "Manhattan Karaoke Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430137,
+          28.134218
+        ]
+      },
+      "properties": {
+        "id": "martinez-canteli-n3437668793",
+        "name": "Martínez Canteli",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431212,
+          28.138047
+        ]
+      },
+      "properties": {
+        "id": "mizu-club-n13462316264",
+        "name": "Mizu Club",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430421,
+          28.147854
+        ]
+      },
+      "properties": {
+        "id": "mojo-tumbao-n438753600",
+        "name": "Mojo tumbao",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431871,
+          28.142457
+        ]
+      },
+      "properties": {
+        "id": "moulin-rouge-n436328011",
+        "name": "Moulin Rouge",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435613,
+          28.13905
+        ]
+      },
+      "properties": {
+        "id": "mowtown-bar-cerveceria-n5194432645",
+        "name": "Mowtown Bar Cervecería",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.444065,
+          28.131351
+        ]
+      },
+      "properties": {
+        "id": "nyc-taxi-rockbar-n4453909903",
+        "name": "NYC Taxi RockBar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Numancia 25",
+        "links": {
+          "website": "https://eventosdeltaxi.com"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430357,
+          28.14624
+        ]
+      },
+      "properties": {
+        "id": "paddys-anchor-n8714739100",
+        "name": "Paddy’s Anchor",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430553,
+          28.137084
+        ]
+      },
+      "properties": {
+        "id": "peach-n5198675212",
+        "name": "Peach",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43189,
+          28.139737
+        ]
+      },
+      "properties": {
+        "id": "piano-bar-guarapo-n5191880214",
+        "name": "Piano Bar Guarapo",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.414481,
+          28.102017
+        ]
+      },
+      "properties": {
+        "id": "pinchobar-la-pelotita-n5081993512",
+        "name": "Pinchobar La Pelotita",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.447198,
+          28.113702
+        ]
+      },
+      "properties": {
+        "id": "piscolabis-la-pilarica-n4558289062",
+        "name": "Piscolabis La Pilarica",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Barranco de la Ballena 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431716,
+          28.137562
+        ]
+      },
+      "properties": {
+        "id": "pool-fiction-centro-de-billar-n5198453561",
+        "name": "Pool Fiction Centro de Billar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434928,
+          28.136485
+        ]
+      },
+      "properties": {
+        "id": "q-damos-aqui-n5233368922",
+        "name": "Q'Damos Aquí",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.436779,
+          28.137385
+        ]
+      },
+      "properties": {
+        "id": "reina-de-noche-n5343232424",
+        "name": "Reina de Noche",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.428781,
+          28.148099
+        ]
+      },
+      "properties": {
+        "id": "riga-n11090054705",
+        "name": "RIGA",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "coffee_shop"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.427747,
+          28.126532
+        ]
+      },
+      "properties": {
+        "id": "sailor-s-bay-n4836927624",
+        "name": "Sailor's Bay",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.413227,
+          28.102011
+        ]
+      },
+      "properties": {
+        "id": "salamanca-n5086545397",
+        "name": "Salamanca",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435359,
+          28.137185
+        ]
+      },
+      "properties": {
+        "id": "salitre-n5233368925",
+        "name": "Salitre",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434066,
+          28.138378
+        ]
+      },
+      "properties": {
+        "id": "saxo-club-cerveceria-n5194555198",
+        "name": "Saxo Club Cervecería",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.440526,
+          28.130279
+        ]
+      },
+      "properties": {
+        "id": "sirens-bar-n5408171293",
+        "name": "Sirens Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.42099,
+          28.111601
+        ]
+      },
+      "properties": {
+        "id": "steampunk-n5046710151",
+        "name": "Steampunk",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.426778,
+          28.118917
+        ]
+      },
+      "properties": {
+        "id": "studio-bar-n5215000351",
+        "name": "Studio Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43565,
+          28.137886
+        ]
+      },
+      "properties": {
+        "id": "taberna-capacho-n5233368933",
+        "name": "Taberna Capacho",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434572,
+          28.137883
+        ]
+      },
+      "properties": {
+        "id": "taberna-kazurra-tk31-n5194555204",
+        "name": "Taberna Kazurra TK31",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.428839,
+          28.147876
+        ]
+      },
+      "properties": {
+        "id": "tafa-cafe-foods-drinks-n1336037198",
+        "name": "Tafa Café - Foods&Drinks",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle López Socas 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432093,
+          28.135655
+        ]
+      },
+      "properties": {
+        "id": "tasty-poke-n6760725808",
+        "name": "Tasty Poke",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415539,
+          28.101561
+        ]
+      },
+      "properties": {
+        "id": "te-lo-dije-perez-n3952025400",
+        "name": "Te lo Dije Pérez",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435673,
+          28.137216
+        ]
+      },
+      "properties": {
+        "id": "templo-de-pandora-n9993033675",
+        "name": "Templo de Pandora",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Plazoleta de Farray 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433774,
+          28.140944
+        ]
+      },
+      "properties": {
+        "id": "tentaciones-n5194432621",
+        "name": "Tentaciones",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429932,
+          28.147747
+        ]
+      },
+      "properties": {
+        "id": "terraza-aloe-n10163932018",
+        "name": "Terraza Aloe",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434436,
+          28.140605
+        ]
+      },
+      "properties": {
+        "id": "texas-bar-n5191404097",
+        "name": "Texas Bar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445002,
+          28.12977
+        ]
+      },
+      "properties": {
+        "id": "tiramisu-n2192845040",
+        "name": "Tiramisú",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.41868,
+          28.108977
+        ]
+      },
+      "properties": {
+        "id": "tu-kelly-n4349824579",
+        "name": "Tu Kelly",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43444,
+          28.137712
+        ]
+      },
+      "properties": {
+        "id": "un-lugar-n5194555210",
+        "name": "Un Lugar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415137,
+          28.09963
+        ]
+      },
+      "properties": {
+        "id": "vega-grande-de-guadalupe-n3964216624",
+        "name": "Vega Grande de Guadalupe",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430194,
+          28.148492
+        ]
+      },
+      "properties": {
+        "id": "vermuteria-valentina-n10163942217",
+        "name": "Vermutería Valentina",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430632,
+          28.145463
+        ]
+      },
+      "properties": {
+        "id": "vesper-brunchen-cocktailbar-n13333698709",
+        "name": "Vesper Brunchen & Cocktailbar",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433134,
+          28.140736
+        ]
+      },
+      "properties": {
+        "id": "victor-s-copas-show-n5194432659",
+        "name": "Victor's Copas Show",
+        "category": "bar",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.41842,
+          28.107536
+        ]
+      },
+      "properties": {
+        "id": "vinofilos-n12772850902",
+        "name": "Vinofilos",
+        "category": "bar",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Viera y Clavijo 23"
+      }
+    }
+  ]
+}

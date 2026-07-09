@@ -1,0 +1,708 @@
+{
+  "type": "FeatureCollection",
+  "name": "outdoor_gym",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430071,
+          28.13375
+        ]
+      },
+      "properties": {
+        "id": "big-man-gym-alcaravaneras-n5204750215",
+        "name": "Big Man Gym Alcaravaneras",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.438078,
+          28.136102
+        ]
+      },
+      "properties": {
+        "id": "brisa-center-surf-n5254458165",
+        "name": "Brisa Center Surf",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43285,
+          28.129201
+        ]
+      },
+      "properties": {
+        "id": "cenbox-n5214997463",
+        "name": "Cenbox",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.422379,
+          28.119557
+        ]
+      },
+      "properties": {
+        "id": "forward-personal-training-health-solutions-n5221943959",
+        "name": "Forward Personal Training & Health Solutions",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.440966,
+          28.130716
+        ]
+      },
+      "properties": {
+        "id": "gimnasio-karate-doksuri-n5448800396",
+        "name": "Gimnasio Karate Doksuri",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.440848,
+          28.133352
+        ]
+      },
+      "properties": {
+        "id": "good-look-gym-fitness-club-n5429332114",
+        "name": "Good Look Gym & Fitness Club",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.429391,
+          28.127885
+        ]
+      },
+      "properties": {
+        "id": "instituto-morft-n5214997510",
+        "name": "Instituto MORFT",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.423992,
+          28.12007
+        ]
+      },
+      "properties": {
+        "id": "macrofit-las-palmas-n5221887009",
+        "name": "MacroFit Las Palmas",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.44594,
+          28.108062
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n12067014736",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445949,
+          28.108011
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n12067014737",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445957,
+          28.107962
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n12067014738",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445964,
+          28.107924
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n12067014739",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445974,
+          28.107865
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n12067014740",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445982,
+          28.107818
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n12067014741",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.462164,
+          28.095496
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-n6429351105",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.444709,
+          28.086449
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w1278779922",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.444555,
+          28.086295
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w1278779923",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.444391,
+          28.086148
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w1278779924",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.443841,
+          28.085537
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w1278779925",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445771,
+          28.11823
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w1482038867",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.42982,
+          28.108422
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w552391309",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434033,
+          28.129285
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w583766596",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.442905,
+          28.106193
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w583804886",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.44126,
+          28.111222
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w583830372",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.450361,
+          28.101372
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w583836318",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.450123,
+          28.102681
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w583836331",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.441672,
+          28.095292
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w583837992",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.451187,
+          28.129724
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w585702731",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.447528,
+          28.130237
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w585702767",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.44589,
+          28.098448
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w754965721",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.445476,
+          28.098655
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w754965722",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.441289,
+          28.11096
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w796589085",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.452132,
+          28.104337
+        ]
+      },
+      "properties": {
+        "id": "outdoor-gym-calisthenics-w835146124",
+        "name": "Outdoor gym / calisthenics",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439427,
+          28.131952
+        ]
+      },
+      "properties": {
+        "id": "paleotraining-n5429332061",
+        "name": "Paleotraining",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439416,
+          28.133896
+        ]
+      },
+      "properties": {
+        "id": "sport-nutrition-n5405963208",
+        "name": "Sport Nutrition",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434322,
+          28.131483
+        ]
+      },
+      "properties": {
+        "id": "tesa-fitness-n5206497832",
+        "name": "TESA Fitness",
+        "category": "outdoor_gym",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "fitness"
+        ]
+      }
+    }
+  ]
+}

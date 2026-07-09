@@ -1,0 +1,585 @@
+{
+  "type": "FeatureCollection",
+  "name": "pub",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43052,
+          28.144208
+        ]
+      },
+      "properties": {
+        "id": "bar-eledari-n436044118",
+        "name": "Bar Eledari",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.446781,
+          28.095084
+        ]
+      },
+      "properties": {
+        "id": "bar-las-venezolanas-n11237334457",
+        "name": "Bar Las Venezolanas",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431641,
+          28.143439
+        ]
+      },
+      "properties": {
+        "id": "bar-n437534250",
+        "name": "Bar",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430803,
+          28.143899
+        ]
+      },
+      "properties": {
+        "id": "bar-nuevo-refugio-ricardo-n436044134",
+        "name": "Bar Nuevo Refugio \"Ricardo\"",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "danish"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432117,
+          28.141058
+        ]
+      },
+      "properties": {
+        "id": "bazar-carroussel-n436700953",
+        "name": "Bazar Carroussel",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.446301,
+          28.129581
+        ]
+      },
+      "properties": {
+        "id": "ca-manolin-n442371041",
+        "name": "Ca'Manolin",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420474,
+          28.109505
+        ]
+      },
+      "properties": {
+        "id": "cafe-d-espacio-n1734772971",
+        "name": "Café d'Espacio",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Cebrián 54",
+        "links": {
+          "website": "https://cafedespacio.org/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435527,
+          28.137866
+        ]
+      },
+      "properties": {
+        "id": "cerveceria-la-regana-n436700930",
+        "name": "Cervecería La Regañá",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.416476,
+          28.103592
+        ]
+      },
+      "properties": {
+        "id": "cubic-pub-n8294253339",
+        "name": "Cubic Pub",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420512,
+          28.109336
+        ]
+      },
+      "properties": {
+        "id": "el-bote-n1734768523",
+        "name": "El Bote",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Cebrián 45"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430178,
+          28.132623
+        ]
+      },
+      "properties": {
+        "id": "el-buho-n442370885",
+        "name": "El Buho",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430916,
+          28.113616
+        ]
+      },
+      "properties": {
+        "id": "el-diez-n1901607573",
+        "name": "El Diez",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.414256,
+          28.100405
+        ]
+      },
+      "properties": {
+        "id": "el-monje-n496130471",
+        "name": "El Monje",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "links": {
+          "website": "https://elmonjelpa.es/taberna-monje-carta/taberna-esp/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4311,
+          28.136572
+        ]
+      },
+      "properties": {
+        "id": "el-pisko-n436025407",
+        "name": "El Pisko",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.436393,
+          28.136299
+        ]
+      },
+      "properties": {
+        "id": "eminencia-n442371027",
+        "name": "Eminencia",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.430767,
+          28.138274
+        ]
+      },
+      "properties": {
+        "id": "fortuni-n4319885498",
+        "name": "Fortuni",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.417029,
+          28.106402
+        ]
+      },
+      "properties": {
+        "id": "grill7-n5046627246",
+        "name": "Grill7",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434031,
+          28.132717
+        ]
+      },
+      "properties": {
+        "id": "hoock-n6419787385",
+        "name": "Hoock",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle General Mas de Gaminde 39"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.431909,
+          28.137666
+        ]
+      },
+      "properties": {
+        "id": "imaginario-n11503342082",
+        "name": "Imaginario",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420023,
+          28.110877
+        ]
+      },
+      "properties": {
+        "id": "irish-corner-n4349860188",
+        "name": "Irish Corner",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.438059,
+          28.136591
+        ]
+      },
+      "properties": {
+        "id": "la-pena-n435698967",
+        "name": "La Peña",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.417324,
+          28.106051
+        ]
+      },
+      "properties": {
+        "id": "las-bravas-n8714963194",
+        "name": "Las Bravas",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Lagunetas 9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439663,
+          28.135847
+        ]
+      },
+      "properties": {
+        "id": "las-buenas-pulgas-n435698944",
+        "name": "Las Buenas Pulgas",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "address": "Paseo Las Canteras 84"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.437223,
+          28.136961
+        ]
+      },
+      "properties": {
+        "id": "las-noches-golfas-n435710897",
+        "name": "Las Noches Golfas",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.443014,
+          28.132216
+        ]
+      },
+      "properties": {
+        "id": "mar-gastrotasca-n4453909901",
+        "name": "Mar Gastrotasca",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.450714,
+          28.129931
+        ]
+      },
+      "properties": {
+        "id": "marea-baja-n435416758",
+        "name": "Marea Baja",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415447,
+          28.102874
+        ]
+      },
+      "properties": {
+        "id": "rocktop-la-peregrina-n10980392305",
+        "name": "Rocktop La Peregrina",
+        "category": "pub",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Peregrina 2",
+        "links": {
+          "website": "https://www.rocktop.es/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.415324,
+          28.101777
+        ]
+      },
+      "properties": {
+        "id": "royale-las-palmas-n5077684549",
+        "name": "Royale Las Palmas",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43176,
+          28.138317
+        ]
+      },
+      "properties": {
+        "id": "sheehans-n5194555199",
+        "name": "Sheehans",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435026,
+          28.136436
+        ]
+      },
+      "properties": {
+        "id": "the-room-n4319920297",
+        "name": "The Room",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.419746,
+          28.109198
+        ]
+      },
+      "properties": {
+        "id": "timbeque-n4333525090",
+        "name": "Timbeque",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434323,
+          28.130467
+        ]
+      },
+      "properties": {
+        "id": "vinos-y-quesos-n5206553517",
+        "name": "Vinos y Quesos",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433223,
+          28.138229
+        ]
+      },
+      "properties": {
+        "id": "vintage-pub-n5194555212",
+        "name": "Vintage Pub",
+        "category": "pub",
+        "source": "osm",
+        "verified": false
+      }
+    }
+  ]
+}

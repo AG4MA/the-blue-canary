@@ -1,0 +1,153 @@
+[
+  {
+    "id": "repeople-casa-vera",
+    "name": "Casa Vera (Repeople)",
+    "category": "coliving",
+    "neighborhood": "San Telmo / Triana",
+    "address": "Calle Pedro de Vera 13",
+    "description": "Restored Canarian townhouse near the historic Triana area, run by Repeople.",
+    "links": { "website": "https://www.repeople.co/coliving/" },
+    "geocode_queries": ["Calle Pedro de Vera 13"]
+  },
+  {
+    "id": "repeople-casanova",
+    "name": "Casanova Coliving (Repeople)",
+    "category": "coliving",
+    "neighborhood": "Ciudad Jardín",
+    "address": "Calle Dr. García Castrillo 10",
+    "description": "Repeople coliving house near Ciudad Jardín.",
+    "links": { "website": "https://www.repeople.co/coliving/" },
+    "geocode_queries": ["Calle Doctor García Castrillo 10"]
+  },
+  {
+    "id": "repeople-casa-jardin",
+    "name": "Casa Jardín Coliving (Repeople)",
+    "category": "coliving",
+    "neighborhood": "Ciudad Jardín",
+    "address": "Calle Doctor García Castrillo 26",
+    "description": "Repeople coliving house near Ciudad Jardín, sister house of Casanova.",
+    "links": { "website": "https://www.repeople.co/coliving/" },
+    "geocode_queries": ["Calle Doctor García Castrillo 26"]
+  },
+  {
+    "id": "un-lugar-house-canteras",
+    "name": "Un Lugar House Canteras",
+    "category": "coliving",
+    "neighborhood": "Las Canteras",
+    "address": "Calle Bernardo de la Torre 50",
+    "description": "Coliving 5 minutes from Las Canteras beach; nomads, entrepreneurs and creatives.",
+    "geocode_queries": ["Calle Bernardo de la Torre 50"]
+  },
+  {
+    "id": "un-lugar-house-san-telmo",
+    "name": "Un Lugar House San Telmo",
+    "category": "coliving",
+    "neighborhood": "San Telmo",
+    "address": "Calle Ángel Guimerá 13",
+    "description": "Second Un Lugar house, in the San Telmo area near the old town.",
+    "geocode_queries": ["Calle Angel Guimera 13"]
+  },
+  {
+    "id": "kite-and-surf-nomad-house",
+    "name": "Kite and Surf Nomad House",
+    "category": "coliving",
+    "neighborhood": "Guanarteme",
+    "address": "Calle de Colombia 9",
+    "description": "Coliving for water sports people — 2 minutes from the beach, surfers and kitesurfers home base.",
+    "links": { "website": "https://kiteandsurfnomadhouse.com" },
+    "geocode_queries": ["Calle Colombia 9"]
+  },
+  {
+    "id": "macaw-25-coliving",
+    "name": "Macaw 25 Coliving",
+    "category": "coliving",
+    "neighborhood": "Guanarteme",
+    "address": "Calle García Morato 25",
+    "description": "Canarian mansion in a quiet neighborhood; desks in every room, weekly cleaning.",
+    "links": { "website": "https://macaw25.com" },
+    "geocode_queries": ["Calle Garcia Morato 25"]
+  },
+  {
+    "id": "coliving-1907",
+    "name": "Coliving 1907",
+    "category": "coliving",
+    "neighborhood": "Triana",
+    "address": "Calle Escritor Benito Pérez Galdós 49",
+    "description": "Coliving in the historic Triana neighborhood.",
+    "links": { "website": "https://coliving1907.com" },
+    "geocode_queries": ["Calle Perez Galdos 49", "Calle Escritor Benito Perez Galdos 49"]
+  },
+  {
+    "id": "ecoisleta-coliving",
+    "name": "Ecoisleta Coliving",
+    "category": "coliving",
+    "neighborhood": "La Isleta",
+    "description": "Eco-friendly coliving with an active community; flexible stays, competitive prices.",
+    "links": { "website": "https://ecoisleta.com" },
+    "coordinates": [-15.428593, 28.149745],
+    "geocode_queries": []
+  },
+  {
+    "id": "restation-coliving",
+    "name": "ReStation Coliving",
+    "category": "coliving",
+    "description": "Coliving + coworking; runs two houses in Gran Canaria, each with its own vibe.",
+    "links": { "website": "https://restation.co" },
+    "coordinates": [-15.433628, 28.137215],
+    "geocode_queries": []
+  },
+  {
+    "id": "la-ventana-azul-surf-hostel",
+    "name": "La Ventana Azul Surf Hostel",
+    "category": "hostel",
+    "neighborhood": "Las Canteras",
+    "address": "Calle El Salvador 7",
+    "description": "Surf hostel right on Las Canteras; board storage, coworking corner, international backpacker hub.",
+    "links": { "website": "https://ventana-azul.net" },
+    "geocode_queries": ["Calle El Salvador 7"]
+  },
+  {
+    "id": "aguita-house",
+    "name": "Agüita House",
+    "category": "hostel",
+    "neighborhood": "Las Canteras",
+    "address": "Paseo de Las Canteras 53",
+    "description": "Social surf hostel on the Las Canteras promenade; events and communal areas, great for solo travelers.",
+    "geocode_queries": ["Paseo de Las Canteras 53"]
+  },
+  {
+    "id": "the-wave-temple",
+    "name": "The Wave Temple",
+    "category": "hostel",
+    "neighborhood": "Guanarteme",
+    "address": "Calle Panamá 81",
+    "description": "Small friendly surf-style hostel steps from Las Canteras; shared kitchen, surf lessons, sunset terrace.",
+    "geocode_queries": ["Calle Panama 81"]
+  },
+  {
+    "id": "la-cicer-surf",
+    "name": "La Cícer (surf zone)",
+    "category": "surf_spot",
+    "neighborhood": "Guanarteme",
+    "description": "The surf end of Las Canteras. Beginner-friendly beach break, surrounded by surf schools.",
+    "coordinates": [-15.4478, 28.133],
+    "geocode_queries": []
+  },
+  {
+    "id": "aguita-surf-school",
+    "name": "Agüita Surf School",
+    "category": "surf_school",
+    "neighborhood": "Guanarteme",
+    "address": "Calle Numancia 47",
+    "description": "Surf school and rental run by the Agüita House crew, near La Cícer.",
+    "geocode_queries": ["Calle Numancia 47"]
+  },
+  {
+    "id": "tamaran-house",
+    "name": "Tamaran House",
+    "category": "hostel",
+    "description": "Cosy hostel with sea-view rooftop, ~10 min from Las Canteras.",
+    "coordinates": [-15.435422, 28.140559],
+    "geocode_queries": []
+  }
+]

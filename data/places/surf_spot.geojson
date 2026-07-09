@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "name": "surf_spot",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.446051,
+          28.132361
+        ]
+      },
+      "properties": {
+        "id": "el-bufo-surf-spot-n6458598731",
+        "name": "El Bufo Surf Spot",
+        "category": "surf_spot",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "surfing"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.436438,
+          28.157919
+        ]
+      },
+      "properties": {
+        "id": "el-confital-surfspot-n6458598732",
+        "name": "El Confital Surfspot",
+        "category": "surf_spot",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "surfing"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.452577,
+          28.130606
+        ]
+      },
+      "properties": {
+        "id": "el-lloret-surfspot-n6458598730",
+        "name": "El Lloret Surfspot",
+        "category": "surf_spot",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "surfing"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439297,
+          28.139708
+        ]
+      },
+      "properties": {
+        "id": "la-barra-surfspot-n6458598733",
+        "name": "La Barra Surfspot",
+        "category": "surf_spot",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "surfing"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.448535,
+          28.132094
+        ]
+      },
+      "properties": {
+        "id": "muellitos-surfspot-n6458598729",
+        "name": "Muellitos Surfspot",
+        "category": "surf_spot",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "surfing"
+        ]
+      }
+    }
+  ]
+}

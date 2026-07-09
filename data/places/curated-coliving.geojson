@@ -1,0 +1,227 @@
+{
+  "type": "FeatureCollection",
+  "name": "coliving",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.419874,
+          28.107056
+        ]
+      },
+      "properties": {
+        "id": "coliving-1907",
+        "name": "Coliving 1907",
+        "category": "coliving",
+        "neighborhood": "Triana",
+        "address": "Calle Escritor Benito Pérez Galdós 49",
+        "description": "Coliving in the historic Triana neighborhood.",
+        "links": {
+          "website": "https://coliving1907.com"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.428593,
+          28.149745
+        ]
+      },
+      "properties": {
+        "id": "ecoisleta-coliving",
+        "name": "Ecoisleta Coliving",
+        "category": "coliving",
+        "neighborhood": "La Isleta",
+        "description": "Eco-friendly coliving with an active community; flexible stays, competitive prices.",
+        "links": {
+          "website": "https://ecoisleta.com"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.438798,
+          28.13536
+        ]
+      },
+      "properties": {
+        "id": "kite-and-surf-nomad-house",
+        "name": "Kite and Surf Nomad House",
+        "category": "coliving",
+        "neighborhood": "Guanarteme",
+        "address": "Calle de Colombia 9",
+        "description": "Coliving for water sports people — 2 minutes from the beach, surfers and kitesurfers home base.",
+        "links": {
+          "website": "https://kiteandsurfnomadhouse.com"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433917,
+          28.123501
+        ]
+      },
+      "properties": {
+        "id": "macaw-25-coliving",
+        "name": "Macaw 25 Coliving",
+        "category": "coliving",
+        "neighborhood": "Guanarteme",
+        "address": "Calle García Morato 25",
+        "description": "Canarian mansion in a quiet neighborhood; desks in every room, weekly cleaning.",
+        "links": {
+          "website": "https://macaw25.com"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433285,
+          28.124989
+        ]
+      },
+      "properties": {
+        "id": "repeople-casa-jardin",
+        "name": "Casa Jardín Coliving (Repeople)",
+        "category": "coliving",
+        "neighborhood": "Ciudad Jardín",
+        "address": "Calle Doctor García Castrillo 26",
+        "description": "Repeople coliving house near Ciudad Jardín, sister house of Casanova.",
+        "links": {
+          "website": "https://www.repeople.co/coliving/"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.418757,
+          28.10962
+        ]
+      },
+      "properties": {
+        "id": "repeople-casa-vera",
+        "name": "Casa Vera (Repeople)",
+        "category": "coliving",
+        "neighborhood": "San Telmo / Triana",
+        "address": "Calle Pedro de Vera 13",
+        "description": "Restored Canarian townhouse near the historic Triana area, run by Repeople.",
+        "links": {
+          "website": "https://www.repeople.co/coliving/"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.432262,
+          28.123387
+        ]
+      },
+      "properties": {
+        "id": "repeople-casanova",
+        "name": "Casanova Coliving (Repeople)",
+        "category": "coliving",
+        "neighborhood": "Ciudad Jardín",
+        "address": "Calle Dr. García Castrillo 10",
+        "description": "Repeople coliving house near Ciudad Jardín.",
+        "links": {
+          "website": "https://www.repeople.co/coliving/"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.433628,
+          28.137215
+        ]
+      },
+      "properties": {
+        "id": "restation-coliving",
+        "name": "ReStation Coliving",
+        "category": "coliving",
+        "description": "Coliving + coworking; runs two houses in Gran Canaria, each with its own vibe.",
+        "links": {
+          "website": "https://restation.co"
+        },
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.434353,
+          28.137712
+        ]
+      },
+      "properties": {
+        "id": "un-lugar-house-canteras",
+        "name": "Un Lugar House Canteras",
+        "category": "coliving",
+        "neighborhood": "Las Canteras",
+        "address": "Calle Bernardo de la Torre 50",
+        "description": "Coliving 5 minutes from Las Canteras beach; nomads, entrepreneurs and creatives.",
+        "source": "manual",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.423779,
+          28.113499
+        ]
+      },
+      "properties": {
+        "id": "un-lugar-house-san-telmo",
+        "name": "Un Lugar House San Telmo",
+        "category": "coliving",
+        "neighborhood": "San Telmo",
+        "address": "Calle Ángel Guimerá 13",
+        "description": "Second Un Lugar house, in the San Telmo area near the old town.",
+        "source": "manual",
+        "verified": false
+      }
+    }
+  ]
+}

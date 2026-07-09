@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "name": "coworking",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43005,
+          28.149579
+        ]
+      },
+      "properties": {
+        "id": "soppa-de-azul-r8738779",
+        "name": "Soppa de Azul",
+        "category": "coworking",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Américo Vespucio 68",
+        "links": {
+          "website": "https://www.soppadeazul.com/"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.440212,
+          28.131659
+        ]
+      },
+      "properties": {
+        "id": "talleres-palermo-n5405804138",
+        "name": "Talleres Palermo",
+        "category": "coworking",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle República Dominicana 18",
+        "links": {
+          "website": "https://tallerespalermo.es"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.438743,
+          28.133762
+        ]
+      },
+      "properties": {
+        "id": "the-sandbox-n5421102424",
+        "name": "The Sandbox",
+        "category": "coworking",
+        "source": "osm",
+        "verified": false,
+        "links": {
+          "website": "https://thesandbox.xyz"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.420773,
+          28.107868
+        ]
+      },
+      "properties": {
+        "id": "triana-coworking-w436406525",
+        "name": "Triana Coworking",
+        "category": "coworking",
+        "source": "osm",
+        "verified": false,
+        "address": "Calle Bravo Murillo 34",
+        "links": {
+          "website": "https://triana-coworking.com"
+        }
+      }
+    }
+  ]
+}

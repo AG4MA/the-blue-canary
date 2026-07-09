@@ -1,0 +1,143 @@
+{
+  "type": "FeatureCollection",
+  "name": "beach",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.416296,
+          28.083009
+        ]
+      },
+      "properties": {
+        "id": "la-caleta-w842219608",
+        "name": "La Caleta",
+        "category": "beach",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "pebblestone"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.417272,
+          28.058548
+        ]
+      },
+      "properties": {
+        "id": "playa-de-la-laja-w40356029",
+        "name": "Playa de La Laja",
+        "category": "beach",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "sand"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.428981,
+          28.130709
+        ]
+      },
+      "properties": {
+        "id": "playa-de-las-alcaravaneras-w30663319",
+        "name": "Playa de Las Alcaravaneras",
+        "category": "beach",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "sand"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.439807,
+          28.139547
+        ]
+      },
+      "properties": {
+        "id": "playa-de-las-canteras-w30598416",
+        "name": "Playa de Las Canteras",
+        "category": "beach",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "sand"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.414468,
+          28.076159
+        ]
+      },
+      "properties": {
+        "id": "playa-de-san-cristobal-w260263170",
+        "name": "Playa de San Cristóbal",
+        "category": "beach",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "sand"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.435981,
+          28.159486
+        ]
+      },
+      "properties": {
+        "id": "playa-del-confital-w701073506",
+        "name": "Playa del Confital",
+        "category": "beach",
+        "source": "osm",
+        "verified": false,
+        "tags": [
+          "pebblestone"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.45065,
+          28.129783
+        ]
+      },
+      "properties": {
+        "id": "plaza-el-yoret-r9985047",
+        "name": "Plaza El Yoret",
+        "category": "beach",
+        "source": "osm",
+        "verified": false
+      }
+    }
+  ]
+}
