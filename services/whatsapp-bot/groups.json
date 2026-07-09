@@ -1,0 +1,9 @@
+{
+  "groups": [
+    { "key": "sport", "name": "🏋️ Sport & Training", "inviteUrl": "", "description": "Calisthenics at the beach parks, runs, padel, anything sweaty" },
+    { "key": "meals", "name": "🍝 Shared Meals", "inviteUrl": "", "description": "Cook together, potlucks, restaurant crawls" },
+    { "key": "surf", "name": "🏄 Surf", "inviteUrl": "", "description": "Dawn patrol at La Cícer, board sharing, conditions" },
+    { "key": "nightlife", "name": "🎶 Nightlife", "inviteUrl": "", "description": "Bars, clubs, live music — tonight's plan" },
+    { "key": "events", "name": "📅 Events", "inviteUrl": "", "description": "Official Blue Canary events and meetups" }
+  ]
+}

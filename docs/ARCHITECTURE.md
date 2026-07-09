@@ -83,9 +83,13 @@ Managed manually at first (automation on Instagram gets accounts banned fast —
 - **Gateway + bot:** one small VPS (e.g. Hetzner ~€4/mo) with Docker Compose: `waha` + `bot`. Session state on a volume.
 - **Secrets:** `.env` on the VPS only, never in Git.
 
-## Open decisions
+## Decisions log
 
-- [ ] Gateway: WAHA vs Evolution API (spike both, pick one — see ROADMAP Phase 0)
-- [ ] LLM: Claude API vs self-hosted (start with Claude Haiku, measure cost)
-- [ ] Domain name
+- **Gateway: WAHA** (2026-07-09) — simpler ops/docs; the bot talks to it only through `bot/src/waha.ts`, so Evolution API remains a one-file swap if WAHA disappoints.
+- **Map: no-build vanilla JS** (2026-07-09) — instead of Vite+TS: zero toolchain, MapLibre from CDN, OpenFreeMap tiles (free, keyless). Revisit only if the app grows real complexity.
+- **LLM: Claude Haiku via API** (2026-07-09) — cheap enough for FAQ volume; interface isolated in `bot/src/llm.ts` for a future self-hosted swap.
+
+## Still open
+
+- [ ] Domain name (using https://ag4ma.github.io/the-blue-canary/ meanwhile)
 - [ ] WhatsApp "Community" feature vs plain linked groups (Community gives an announcement channel for free)

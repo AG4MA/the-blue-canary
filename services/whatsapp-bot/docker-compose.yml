@@ -1,0 +1,32 @@
+services:
+  waha:
+    image: devlikeapro/waha:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000" # dashboard/API only from the VPS itself (use SSH tunnel)
+    environment:
+      - WHATSAPP_API_KEY=${WAHA_API_KEY}
+      - WAHA_API_KEY=${WAHA_API_KEY}
+      - WHATSAPP_HOOK_URL=http://bot:8080/webhook
+      - WHATSAPP_HOOK_EVENTS=message,group.v2.join
+    volumes:
+      - waha-sessions:/app/.sessions
+
+  bot:
+    build: ./bot
+    restart: unless-stopped
+    environment:
+      - WAHA_URL=http://waha:3000
+      - WAHA_API_KEY=${WAHA_API_KEY}
+      - WAHA_SESSION=${WAHA_SESSION:-default}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - ANTHROPIC_MODEL=${ANTHROPIC_MODEL:-claude-haiku-4-5}
+      - MAP_URL=${MAP_URL:-https://ag4ma.github.io/the-blue-canary/}
+      - BOT_PORT=8080
+    volumes:
+      - ./groups.json:/app/groups.json:ro
+    depends_on:
+      - waha
+
+volumes:
+  waha-sessions:

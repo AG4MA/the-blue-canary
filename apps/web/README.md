@@ -1,14 +1,30 @@
 # Map web app
 
-Static SPA: Vite + TypeScript + MapLibre GL JS. Renders `data/places/*.geojson` with category filters, popups, geolocation and `?place=<id>` deep links.
+No-build static site: plain HTML/CSS/JS + [MapLibre GL JS](https://maplibre.org/) (CDN) +
+[OpenFreeMap](https://openfreemap.org/) vector tiles (free, no API key).
 
-Doubles as the landing page for the QR onboarding funnel (join button → WhatsApp invite link, with `?src=<location>` tracking).
+Live: **https://ag4ma.github.io/the-blue-canary/** (deployed by
+[.github/workflows/deploy-pages.yml](../../.github/workflows/deploy-pages.yml) on every push to `main`).
 
-Not scaffolded yet — see [docs/ROADMAP.md](../../docs/ROADMAP.md) Phase 0.
+Features:
 
-Planned bootstrap:
+- Renders every `data/places/*.geojson` listed in `data/places/index.json`
+- Category filter chips with counts (bars/pubs off by default — 188 pins is a lot)
+- Popups: description, address, website/Instagram, Google Maps directions, copy-link
+- Deep links `?place=<id>` (fly-to + popup) — used by the bot to point at spots
+- `?src=<slug>` QR tracking (stored in localStorage, shown in the join modal)
+- "Join the community" modal: WhatsApp / Instagram / GitHub links from [`config.js`](config.js) — empty string renders as "coming soon"
+- Geolocate button, mobile-first dark UI
+
+## Local dev
 
 ```sh
-npm create vite@latest . -- --template vanilla-ts
-npm i maplibre-gl
+# from the repo root
+python -m http.server 8000
+# open http://localhost:8000/apps/web/
 ```
+
+## Things to fill in ([`config.js`](config.js))
+
+- `whatsappInviteUrl` — once the community exists
+- `instagramUrl` — once the page exists

@@ -7,13 +7,17 @@
 The most important phase: **when I land, (almost) everything must be ready.**
 
 - [x] Repo scaffold + architecture
-- [ ] Map MVP: static site rendering `data/places/*.geojson` with category filters
-- [ ] Seed data: first pass of scraping (OSM Overpass) for gyms, bars, beaches, surf schools
-- [ ] Manual list: co-livings & hostels of Las Palmas (desk research)
-- [ ] WhatsApp gateway spike: WAHA vs Evolution API — pick one, get a bot echoing in a test group
-- [ ] Bot MVP: welcome message + group index + LLM FAQ answering
-- [ ] Landing page with join flow + QR code generation script
-- [ ] Instagram page created (name, bio, link in bio)
+- [x] Map MVP: static site rendering `data/places/*.geojson` with category filters — live at https://ag4ma.github.io/the-blue-canary/
+- [x] Seed data: OSM Overpass scrape — 259 places (gyms, bars, pubs, clubs, beaches, surf spots, coworkings)
+- [x] Manual list: 10 co-livings + 4 hostels + surf school, desk-researched & geocoded (`verified: false`)
+- [x] Gateway decision: **WAHA** (Evolution API as fallback; gateway isolated in `bot/src/waha.ts`)
+- [x] Bot MVP: welcome on join + `!map`/`!groups`/`!help` + LLM FAQ (Claude Haiku) + anti-ban throttle — code done, typechecked, needs number + VPS to go live
+- [x] Join flow on the map + QR generation script (7 QRs generated with `?src=` tracking)
+- [ ] **Dedicated WhatsApp number** (SIM/eSIM — Alessandro)
+- [ ] **VPS** (~€4/mo Hetzner) + `docker compose up`, pair the number (Alessandro)
+- [ ] **Anthropic API key** in `.env` (Alessandro)
+- [ ] Create the real WhatsApp community + groups, paste invite links into `services/whatsapp-bot/groups.json` and `apps/web/config.js`
+- [ ] Instagram page created (name, bio, link in bio) — then fill `instagramUrl` in `apps/web/config.js`
 
 ## Phase 1 — On the ground: mapping & seeding the community
 
