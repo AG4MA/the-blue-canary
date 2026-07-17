@@ -22,9 +22,10 @@ jobs:
 
       - name: Assemble site
         run: |
-          mkdir -p _site/data/places
+          mkdir -p _site/data/places _site/data/events
           cp -r apps/web/. _site/
           cp data/places/*.geojson _site/data/places/
+          cp data/events/*.json _site/data/events/
           # regenerate the manifest from the files actually present
           (cd _site/data/places && ls *.geojson | python3 -c "import sys, json; print(json.dumps([l.strip() for l in sys.stdin]))") > _site/data/places/index.json
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="The Blue Canary">
+  <rect width="512" height="512" rx="96" fill="#061624"/>
+  <circle cx="258" cy="238" r="146" fill="#51c7f5"/>
+  <path d="M156 300c42 72 151 96 226 20-39 115-182 139-262 50 16-19 27-42 36-70Z" fill="#ffcf5a"/>
+  <circle cx="300" cy="206" r="20" fill="#061624"/>
+  <path d="M386 222l66 32-66 34c13-21 13-45 0-66Z" fill="#ffcf5a"/>
+  <path d="M120 198c-42 14-70 44-86 86 48-22 85-22 124 2-21-24-32-53-38-88Z" fill="#51c7f5"/>
+  <text x="256" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="900" fill="#f7fbff">BC</text>
+</svg>

@@ -20,6 +20,7 @@ function loadGroups(path: string): GroupDef[] {
 export const config = {
   wahaUrl: process.env.WAHA_URL ?? "http://localhost:3000",
   wahaApiKey: process.env.WAHA_API_KEY ?? "",
+  webhookHmacKey: process.env.WEBHOOK_HMAC_KEY ?? "",
   wahaSession: process.env.WAHA_SESSION ?? "default",
   anthropicApiKey: process.env.ANTHROPIC_API_KEY ?? "",
   anthropicModel: process.env.ANTHROPIC_MODEL ?? "claude-haiku-4-5",

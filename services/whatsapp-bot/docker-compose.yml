@@ -8,9 +8,18 @@ services:
       - WHATSAPP_API_KEY=${WAHA_API_KEY}
       - WAHA_API_KEY=${WAHA_API_KEY}
       - WHATSAPP_HOOK_URL=http://bot:8080/webhook
-      - WHATSAPP_HOOK_EVENTS=message,group.v2.join
+      - WHATSAPP_HOOK_EVENTS=message,group.v2.join,group.v2.participants
+      - WHATSAPP_HOOK_HMAC_KEY=${WEBHOOK_HMAC_KEY}
+      - WHATSAPP_HOOK_RETRIES_POLICY=linear
+      - WHATSAPP_HOOK_RETRIES_DELAY_SECONDS=2
+      - WHATSAPP_HOOK_RETRIES_ATTEMPTS=4
     volumes:
       - waha-sessions:/app/.sessions
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/server/version"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
 
   bot:
     build: ./bot
@@ -18,6 +27,7 @@ services:
     environment:
       - WAHA_URL=http://waha:3000
       - WAHA_API_KEY=${WAHA_API_KEY}
+      - WEBHOOK_HMAC_KEY=${WEBHOOK_HMAC_KEY}
       - WAHA_SESSION=${WAHA_SESSION:-default}
       - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
       - ANTHROPIC_MODEL=${ANTHROPIC_MODEL:-claude-haiku-4-5}
@@ -26,7 +36,13 @@ services:
     volumes:
       - ./groups.json:/app/groups.json:ro
     depends_on:
-      - waha
+      waha:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
 
 volumes:
   waha-sessions:

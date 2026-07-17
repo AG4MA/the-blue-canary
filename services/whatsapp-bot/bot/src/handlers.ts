@@ -10,30 +10,35 @@ interface MessagePayload {
   participant?: string;
 }
 
+interface GroupParticipantsPayload {
+  type?: "join" | "leave" | "promote" | "demote";
+  group?: { id?: string; subject?: string };
+  participants?: Array<{ id?: string; role?: string }>;
+}
+
 const isGroupChat = (chatId: string) => chatId.endsWith("@g.us");
 
 function groupIndexText(): string {
-  if (!config.groups.length) return "No groups configured yet — stay tuned! 🐦";
+  if (!config.groups.length) return "No groups configured yet. Stay tuned.";
   return config.groups
-    .map((g) => `${g.name} — ${g.description}${g.inviteUrl ? `\n   👉 ${g.inviteUrl}` : ""}`)
+    .map((g) => `${g.name} - ${g.description}${g.inviteUrl ? `\n${g.inviteUrl}` : ""}`)
     .join("\n\n");
 }
 
-const HELP = `🐦 *The Blue Canary* — Las Palmas community
+const HELP = `*The Blue Canary* - Las Palmas community
 
-*!map* — the community map (gyms, surf, colivings, nightlife…)
-*!groups* — our WhatsApp groups
-*!help* — this message
+*!map* - the community map
+*!groups* - our WhatsApp groups
+*!help* - this message
 
-Or just ask me anything about life in Las Palmas 🌴`;
+Or ask me about life in Las Palmas. I answer only for the community and the island.`;
 
-const WELCOME = `Welcome to The Blue Canary 🐦🌴
+const WELCOME = `Welcome to The Blue Canary.
 
-Here's everything you need:
-🗺️ The map of Las Palmas (surf, gyms, colivings, nightlife): ${config.mapUrl}
-💬 Type *!groups* in a DM to me to see all our groups.
+Map: ${config.mapUrl}
+Groups: send me *!groups* in DM.
 
-Say hi and tell us where you're staying! 👋`;
+Tell the community where you are staying and what you want to do this week.`;
 
 export async function onMessage(payload: MessagePayload): Promise<void> {
   if (!payload || payload.fromMe) return;
@@ -44,39 +49,41 @@ export async function onMessage(payload: MessagePayload): Promise<void> {
   const inGroup = isGroupChat(chatId);
   const isCommand = body.startsWith("!");
 
-  // In groups: only react to explicit commands, never to normal chatter.
   if (inGroup && !isCommand) return;
 
   if (isCommand) {
     const cmd = body.slice(1).split(/\s/)[0].toLowerCase();
     switch (cmd) {
       case "map":
-        return sendText(chatId, `🗺️ The community map:\n${config.mapUrl}`);
+        return sendText(chatId, `Community map:\n${config.mapUrl}`);
       case "groups":
         return sendText(chatId, groupIndexText());
       case "help":
         return sendText(chatId, HELP);
       default:
-        if (inGroup) return; // unknown command in group: stay silent
+        if (inGroup) return;
         return sendText(chatId, HELP);
     }
   }
 
-  // Direct message, free text → LLM
   await startTyping(chatId);
   const reply = await answer(body);
   if (reply) {
     await sendText(chatId, reply);
   } else {
-    await sendText(
-      chatId,
-      `I'm not fully awake yet 🐦 Try *!map* or *!groups* — or ask a human in the community!`
-    );
+    await sendText(chatId, "I am not fully connected to the brain yet. Try *!map* or *!groups*, or ask the community.");
   }
 }
 
 export async function onGroupJoin(payload: { group?: { id?: string } } & Record<string, unknown>): Promise<void> {
   const groupId = payload?.group?.id ?? (payload as { chatId?: string }).chatId;
+  if (!groupId) return;
+  await sendText(groupId, WELCOME);
+}
+
+export async function onGroupParticipants(payload: GroupParticipantsPayload): Promise<void> {
+  if (payload?.type !== "join") return;
+  const groupId = payload.group?.id;
   if (!groupId) return;
   await sendText(groupId, WELCOME);
 }

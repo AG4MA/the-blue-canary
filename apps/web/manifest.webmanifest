@@ -1,0 +1,18 @@
+{
+  "name": "The Blue Canary",
+  "short_name": "Blue Canary",
+  "description": "Las Palmas community map and WhatsApp hub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061624",
+  "theme_color": "#06233f",
+  "icons": [
+    {
+      "src": "icons/blue-canary.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

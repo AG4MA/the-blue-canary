@@ -2,39 +2,94 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Blue Canary — Las Palmas community map</title>
-  <meta name="description" content="The community map of Las Palmas de Gran Canaria: colivings, hostels, outdoor gyms, surf, nightlife. Join the community." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐦</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Blue Canary - Las Palmas community map</title>
+  <meta name="description" content="The community map and WhatsApp hub for Las Palmas de Gran Canaria: colivings, hostels, outdoor gyms, surf, nightlife and events." />
+  <meta name="theme-color" content="#06233f" />
+  <link rel="icon" href="icons/blue-canary.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
-      <span class="brand-emoji">🐦</span>
-      <div>
-        <h1>The Blue Canary</h1>
-        <p>The community map of Las Palmas de Gran Canaria</p>
-      </div>
+    <a class="brand" href="./" aria-label="The Blue Canary home">
+      <span class="brand-mark" aria-hidden="true">BC</span>
+      <span>
+        <strong>The Blue Canary</strong>
+        <small>Las Palmas community map</small>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <button id="install-btn" class="ghost-btn" type="button" hidden>Install</button>
+      <button id="join-btn" class="join-btn" type="button">Join</button>
     </div>
-    <button id="join-btn" class="join-btn">Join the community 💬</button>
   </header>
 
-  <nav id="filters" class="filters" aria-label="Category filters"></nav>
+  <main class="app-shell">
+    <section class="map-panel" aria-label="Community map">
+      <nav id="filters" class="filters" aria-label="Category filters"></nav>
+      <div id="map" role="application" aria-label="Map of Las Palmas"></div>
+    </section>
 
-  <div id="map" role="application" aria-label="Map of Las Palmas"></div>
+    <aside class="community-panel" aria-label="Community hub">
+      <section class="panel-section intro">
+        <p class="eyebrow">Community hub</p>
+        <h1>Find your people in Las Palmas.</h1>
+        <p>Map first, WhatsApp second: discover useful places, join the right group, propose events and keep the community alive on the ground.</p>
+        <div class="cta-row">
+          <a id="panel-whatsapp-link" class="primary-link" href="#">Join WhatsApp</a>
+          <a id="panel-instagram-link" class="secondary-link" href="#">Instagram</a>
+        </div>
+      </section>
+
+      <section class="panel-section stats" aria-label="Map stats">
+        <div>
+          <strong id="place-count">0</strong>
+          <span>places</span>
+        </div>
+        <div>
+          <strong id="event-count">0</strong>
+          <span>events</span>
+        </div>
+        <div>
+          <strong id="source-label">direct</strong>
+          <span>source</span>
+        </div>
+      </section>
+
+      <section class="panel-section">
+        <div class="section-title">
+          <h2>Upcoming</h2>
+          <a id="propose-event-link" href="#">Propose</a>
+        </div>
+        <div id="events-list" class="events-list" aria-live="polite"></div>
+      </section>
+
+      <section class="panel-section">
+        <div class="section-title">
+          <h2>Improve the map</h2>
+          <a id="submit-place-link" href="#">Submit place</a>
+        </div>
+        <p class="quiet">Every place starts unverified. The strong version of this product is built from member reports, admin approval and field checks.</p>
+      </section>
+    </aside>
+  </main>
 
   <dialog id="join-modal" class="join-modal">
-    <h2>Join The Blue Canary 🐦</h2>
-    <p>One WhatsApp community for the people of Las Palmas' colivings &amp; hostels — sport, shared meals, surf, nightlife, events. All in English.</p>
-    <div class="join-links">
-      <a id="whatsapp-link" class="join-link whatsapp" href="#" target="_blank" rel="noopener">💬 Join on WhatsApp</a>
-      <a id="instagram-link" class="join-link instagram" href="#" target="_blank" rel="noopener">📸 Follow on Instagram</a>
-      <a id="github-link" class="join-link github" href="#" target="_blank" rel="noopener">🛠️ Contribute on GitHub</a>
-    </div>
-    <p id="join-note" class="join-note"></p>
-    <button id="join-close" class="join-close">Close</button>
+    <form method="dialog">
+      <div class="modal-head">
+        <h2>Join The Blue Canary</h2>
+        <button class="icon-btn" value="close" aria-label="Close" type="submit">x</button>
+      </div>
+      <p>One WhatsApp community for Las Palmas: announcements, community chat, events, surf, sport and useful local knowledge.</p>
+      <div class="join-links">
+        <a id="whatsapp-link" class="join-link whatsapp" href="#" target="_blank" rel="noopener">Join on WhatsApp</a>
+        <a id="instagram-link" class="join-link instagram" href="#" target="_blank" rel="noopener">Follow on Instagram</a>
+        <a id="github-link" class="join-link github" href="#" target="_blank" rel="noopener">Contribute on GitHub</a>
+      </div>
+      <p id="join-note" class="join-note"></p>
+    </form>
   </dialog>
 
   <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
